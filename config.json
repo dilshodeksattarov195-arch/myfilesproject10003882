@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifystringify",
+        "uuid": 18028008,
+        "checksum": "fhs0w33"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
